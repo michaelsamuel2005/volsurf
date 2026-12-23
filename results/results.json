@@ -1,0 +1,517 @@
+{
+ "fit_quality": [
+  {
+   "currency": "BTC",
+   "model": "essvi",
+   "rmse_median": 2.0167,
+   "rmse_mean": 2.2486,
+   "inside": 0.3897,
+   "butterfly_slices": 0,
+   "slices": 99,
+   "quotes": 4120
+  },
+  {
+   "currency": "BTC",
+   "model": "ssvi",
+   "rmse_median": 2.8054,
+   "rmse_mean": 3.1002,
+   "inside": 0.168,
+   "butterfly_slices": 0,
+   "slices": 99,
+   "quotes": 4120
+  },
+  {
+   "currency": "BTC",
+   "model": "svi",
+   "rmse_median": 0.5206,
+   "rmse_mean": 0.6559,
+   "inside": 0.8244,
+   "butterfly_slices": 0,
+   "slices": 99,
+   "quotes": 4120
+  },
+  {
+   "currency": "ETH",
+   "model": "essvi",
+   "rmse_median": 2.0766,
+   "rmse_mean": 1.9909,
+   "inside": 0.5867,
+   "butterfly_slices": 0,
+   "slices": 99,
+   "quotes": 3005
+  },
+  {
+   "currency": "ETH",
+   "model": "ssvi",
+   "rmse_median": 2.8933,
+   "rmse_mean": 3.0822,
+   "inside": 0.3294,
+   "butterfly_slices": 0,
+   "slices": 99,
+   "quotes": 3005
+  },
+  {
+   "currency": "ETH",
+   "model": "svi",
+   "rmse_median": 0.2431,
+   "rmse_mean": 0.2609,
+   "inside": 0.997,
+   "butterfly_slices": 0,
+   "slices": 99,
+   "quotes": 3005
+  }
+ ],
+ "calendar": [
+  {
+   "currency": "BTC",
+   "cal_svi": 0,
+   "cal_ssvi": 0,
+   "cal_essvi": 0,
+   "cal_svi_ext": 23,
+   "cal_ssvi_ext": 0,
+   "cal_essvi_ext": 0,
+   "pairs": 88
+  },
+  {
+   "currency": "ETH",
+   "cal_svi": 0,
+   "cal_ssvi": 0,
+   "cal_essvi": 0,
+   "cal_svi_ext": 11,
+   "cal_ssvi_ext": 0,
+   "cal_essvi_ext": 0,
+   "pairs": 88
+  }
+ ],
+ "snapshots": 11,
+ "quotes_per_snapshot": {
+  "BTC": 375.0,
+  "ETH": 273.0
+ },
+ "mark_iv_check_median_abs_volpts": {
+  "BTC": 0.0048,
+  "ETH": 0.0116
+ },
+ "executable_arbitrage": {
+  "BTC": {
+   "arb_vertical": 0,
+   "arb_butterfly": 0,
+   "arb_checked": 9688
+  },
+  "ETH": {
+   "arb_vertical": 0,
+   "arb_butterfly": 0,
+   "arb_checked": 7403
+  }
+ },
+ "next_snapshot": [
+  {
+   "currency": "BTC",
+   "rule": "last_quote",
+   "sse": 0.0325,
+   "n": 3735,
+   "rmse_volpts": 0.2949
+  },
+  {
+   "currency": "BTC",
+   "rule": "sticky_moneyness",
+   "sse": 0.3521,
+   "n": 3744,
+   "rmse_volpts": 0.9697
+  },
+  {
+   "currency": "BTC",
+   "rule": "sticky_strike",
+   "sse": 0.3567,
+   "n": 3744,
+   "rmse_volpts": 0.9761
+  },
+  {
+   "currency": "ETH",
+   "rule": "last_quote",
+   "sse": 0.0331,
+   "n": 2724,
+   "rmse_volpts": 0.3488
+  },
+  {
+   "currency": "ETH",
+   "rule": "sticky_moneyness",
+   "sse": 0.0338,
+   "n": 2732,
+   "rmse_volpts": 0.3518
+  },
+  {
+   "currency": "ETH",
+   "rule": "sticky_strike",
+   "sse": 0.046,
+   "n": 2732,
+   "rmse_volpts": 0.4104
+  }
+ ],
+ "forecast": [
+  {
+   "currency": "BTC",
+   "h": 1,
+   "model": "HAR",
+   "n": 1794,
+   "qlike": 0.3245,
+   "qlike_vs_har_pct": 0.0,
+   "mse_ratio": 1.0,
+   "dm_t": NaN,
+   "dm_p_one_sided": NaN
+  },
+  {
+   "currency": "BTC",
+   "h": 1,
+   "model": "HAR + DVOL",
+   "n": 1794,
+   "qlike": 0.3147,
+   "qlike_vs_har_pct": 2.9963,
+   "mse_ratio": 0.9407,
+   "dm_t": 2.4765,
+   "dm_p_one_sided": 0.0066
+  },
+  {
+   "currency": "BTC",
+   "h": 1,
+   "model": "HAR + attention",
+   "n": 1794,
+   "qlike": 0.32,
+   "qlike_vs_har_pct": 1.3671,
+   "mse_ratio": 1.0142,
+   "dm_t": 0.9968,
+   "dm_p_one_sided": 0.1594
+  },
+  {
+   "currency": "BTC",
+   "h": 1,
+   "model": "HAR + DVOL + attention",
+   "n": 1794,
+   "qlike": 0.3161,
+   "qlike_vs_har_pct": 2.5813,
+   "mse_ratio": 0.9665,
+   "dm_t": 1.7782,
+   "dm_p_one_sided": 0.0377
+  },
+  {
+   "currency": "BTC",
+   "h": 7,
+   "model": "HAR",
+   "n": 1788,
+   "qlike": 0.215,
+   "qlike_vs_har_pct": 0.0,
+   "mse_ratio": 1.0,
+   "dm_t": NaN,
+   "dm_p_one_sided": NaN
+  },
+  {
+   "currency": "BTC",
+   "h": 7,
+   "model": "HAR + DVOL",
+   "n": 1788,
+   "qlike": 0.2031,
+   "qlike_vs_har_pct": 5.5501,
+   "mse_ratio": 0.9323,
+   "dm_t": 2.2488,
+   "dm_p_one_sided": 0.0123
+  },
+  {
+   "currency": "BTC",
+   "h": 7,
+   "model": "HAR + attention",
+   "n": 1788,
+   "qlike": 0.2056,
+   "qlike_vs_har_pct": 4.3553,
+   "mse_ratio": 0.9725,
+   "dm_t": 0.9079,
+   "dm_p_one_sided": 0.182
+  },
+  {
+   "currency": "BTC",
+   "h": 7,
+   "model": "HAR + DVOL + attention",
+   "n": 1788,
+   "qlike": 0.2058,
+   "qlike_vs_har_pct": 4.2676,
+   "mse_ratio": 0.9615,
+   "dm_t": 0.8297,
+   "dm_p_one_sided": 0.2033
+  },
+  {
+   "currency": "BTC",
+   "h": 30,
+   "model": "HAR",
+   "n": 1765,
+   "qlike": 0.1619,
+   "qlike_vs_har_pct": 0.0,
+   "mse_ratio": 1.0,
+   "dm_t": NaN,
+   "dm_p_one_sided": NaN
+  },
+  {
+   "currency": "BTC",
+   "h": 30,
+   "model": "HAR + DVOL",
+   "n": 1765,
+   "qlike": 0.134,
+   "qlike_vs_har_pct": 17.2172,
+   "mse_ratio": 0.9551,
+   "dm_t": 3.1666,
+   "dm_p_one_sided": 0.0008
+  },
+  {
+   "currency": "BTC",
+   "h": 30,
+   "model": "HAR + attention",
+   "n": 1765,
+   "qlike": 0.1515,
+   "qlike_vs_har_pct": 6.4128,
+   "mse_ratio": 0.7763,
+   "dm_t": 0.4562,
+   "dm_p_one_sided": 0.3241
+  },
+  {
+   "currency": "BTC",
+   "h": 30,
+   "model": "HAR + DVOL + attention",
+   "n": 1765,
+   "qlike": 0.1476,
+   "qlike_vs_har_pct": 8.8727,
+   "mse_ratio": 0.7582,
+   "dm_t": 0.5977,
+   "dm_p_one_sided": 0.275
+  },
+  {
+   "currency": "ETH",
+   "h": 1,
+   "model": "HAR",
+   "n": 1794,
+   "qlike": 0.2848,
+   "qlike_vs_har_pct": 0.0,
+   "mse_ratio": 1.0,
+   "dm_t": NaN,
+   "dm_p_one_sided": NaN
+  },
+  {
+   "currency": "ETH",
+   "h": 1,
+   "model": "HAR + DVOL",
+   "n": 1794,
+   "qlike": 0.2767,
+   "qlike_vs_har_pct": 2.8384,
+   "mse_ratio": 0.9631,
+   "dm_t": 2.8842,
+   "dm_p_one_sided": 0.002
+  },
+  {
+   "currency": "ETH",
+   "h": 1,
+   "model": "HAR + attention",
+   "n": 1794,
+   "qlike": 0.2837,
+   "qlike_vs_har_pct": 0.3906,
+   "mse_ratio": 1.0073,
+   "dm_t": 0.3897,
+   "dm_p_one_sided": 0.3484
+  },
+  {
+   "currency": "ETH",
+   "h": 1,
+   "model": "HAR + DVOL + attention",
+   "n": 1794,
+   "qlike": 0.2776,
+   "qlike_vs_har_pct": 2.5419,
+   "mse_ratio": 0.9775,
+   "dm_t": 2.62,
+   "dm_p_one_sided": 0.0044
+  },
+  {
+   "currency": "ETH",
+   "h": 7,
+   "model": "HAR",
+   "n": 1788,
+   "qlike": 0.207,
+   "qlike_vs_har_pct": 0.0,
+   "mse_ratio": 1.0,
+   "dm_t": NaN,
+   "dm_p_one_sided": NaN
+  },
+  {
+   "currency": "ETH",
+   "h": 7,
+   "model": "HAR + DVOL",
+   "n": 1788,
+   "qlike": 0.1994,
+   "qlike_vs_har_pct": 3.6424,
+   "mse_ratio": 0.9651,
+   "dm_t": 1.3361,
+   "dm_p_one_sided": 0.0908
+  },
+  {
+   "currency": "ETH",
+   "h": 7,
+   "model": "HAR + attention",
+   "n": 1788,
+   "qlike": 0.2048,
+   "qlike_vs_har_pct": 1.0448,
+   "mse_ratio": 0.9898,
+   "dm_t": 0.208,
+   "dm_p_one_sided": 0.4176
+  },
+  {
+   "currency": "ETH",
+   "h": 7,
+   "model": "HAR + DVOL + attention",
+   "n": 1788,
+   "qlike": 0.2043,
+   "qlike_vs_har_pct": 1.3011,
+   "mse_ratio": 0.9982,
+   "dm_t": 0.2507,
+   "dm_p_one_sided": 0.401
+  },
+  {
+   "currency": "ETH",
+   "h": 30,
+   "model": "HAR",
+   "n": 1765,
+   "qlike": 0.1531,
+   "qlike_vs_har_pct": 0.0,
+   "mse_ratio": 1.0,
+   "dm_t": NaN,
+   "dm_p_one_sided": NaN
+  },
+  {
+   "currency": "ETH",
+   "h": 30,
+   "model": "HAR + DVOL",
+   "n": 1765,
+   "qlike": 0.1394,
+   "qlike_vs_har_pct": 8.9536,
+   "mse_ratio": 1.1061,
+   "dm_t": 2.099,
+   "dm_p_one_sided": 0.0179
+  },
+  {
+   "currency": "ETH",
+   "h": 30,
+   "model": "HAR + attention",
+   "n": 1765,
+   "qlike": 0.14,
+   "qlike_vs_har_pct": 8.5515,
+   "mse_ratio": 0.8206,
+   "dm_t": 0.626,
+   "dm_p_one_sided": 0.2657
+  },
+  {
+   "currency": "ETH",
+   "h": 30,
+   "model": "HAR + DVOL + attention",
+   "n": 1765,
+   "qlike": 0.1444,
+   "qlike_vs_har_pct": 5.7322,
+   "mse_ratio": 0.9722,
+   "dm_t": 0.3932,
+   "dm_p_one_sided": 0.3471
+  }
+ ],
+ "vrp": [
+  {
+   "currency": "BTC",
+   "year": "2021",
+   "days": 279,
+   "mean_gap_volpts": 7.55,
+   "share_dvol_above": 0.853
+  },
+  {
+   "currency": "BTC",
+   "year": "2022",
+   "days": 365,
+   "mean_gap_volpts": 10.822,
+   "share_dvol_above": 0.693
+  },
+  {
+   "currency": "BTC",
+   "year": "2023",
+   "days": 364,
+   "mean_gap_volpts": 5.354,
+   "share_dvol_above": 0.681
+  },
+  {
+   "currency": "BTC",
+   "year": "2024",
+   "days": 366,
+   "mean_gap_volpts": 5.51,
+   "share_dvol_above": 0.77
+  },
+  {
+   "currency": "BTC",
+   "year": "2025",
+   "days": 365,
+   "mean_gap_volpts": 2.446,
+   "share_dvol_above": 0.679
+  },
+  {
+   "currency": "BTC",
+   "year": "2026",
+   "days": 305,
+   "mean_gap_volpts": -0.613,
+   "share_dvol_above": 0.587
+  },
+  {
+   "currency": "BTC",
+   "year": "all",
+   "days": 2044,
+   "mean_gap_volpts": 5.248,
+   "share_dvol_above": 0.708
+  },
+  {
+   "currency": "ETH",
+   "year": "2021",
+   "days": 279,
+   "mean_gap_volpts": 2.323,
+   "share_dvol_above": 0.735
+  },
+  {
+   "currency": "ETH",
+   "year": "2022",
+   "days": 365,
+   "mean_gap_volpts": 8.556,
+   "share_dvol_above": 0.63
+  },
+  {
+   "currency": "ETH",
+   "year": "2023",
+   "days": 364,
+   "mean_gap_volpts": 4.765,
+   "share_dvol_above": 0.687
+  },
+  {
+   "currency": "ETH",
+   "year": "2024",
+   "days": 366,
+   "mean_gap_volpts": 2.632,
+   "share_dvol_above": 0.667
+  },
+  {
+   "currency": "ETH",
+   "year": "2025",
+   "days": 365,
+   "mean_gap_volpts": -1.776,
+   "share_dvol_above": 0.466
+  },
+  {
+   "currency": "ETH",
+   "year": "2026",
+   "days": 305,
+   "mean_gap_volpts": 1.505,
+   "share_dvol_above": 0.613
+  },
+  {
+   "currency": "ETH",
+   "year": "all",
+   "days": 2044,
+   "mean_gap_volpts": 3.072,
+   "share_dvol_above": 0.629
+  }
+ ]
+}
